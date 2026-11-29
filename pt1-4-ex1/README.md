@@ -39,7 +39,6 @@ pt1-4-ex1/
 ├── assets/
 │   ├── topologia.png
 │   ├── topologia.drawio
-│   ├── terraform_apply.png
 │   └── aws_ec2_console.png
 ├── README.md
 ├── main.tf
@@ -124,8 +123,6 @@ instance_ids = ["i-0a1b2c3d4e5f67890", "i-0f9e8d7c6b5a43210"]
 instance_names = ["pt1-4-ex1-ec2-1", "pt1-4-ex1-ec2-2"]
 public_ips = ["54.x.x.x", "3.x.x.x"]
 ```
-
-![Terraform apply](assets/terraform_apply.png)
 
 ### 5. Comprovar a la consola d'AWS
 
